@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Apology For You ❤️</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:Georgia,serif;
+  background:linear-gradient(145deg,#fff0f5,#ffdce9,#f5ddff);
+  color:#71445b;
+  text-align:center;
+  overflow-x:hidden;
+}
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:30px 20px;
+}
+
+h1{
+  font-size:clamp(38px,9vw,60px);
+  color:#d63384;
+  margin-bottom:15px;
+}
+
+h2{
+  color:#d63384;
+  margin-bottom:20px;
+  font-size:27px;
+}
+
+p{
+  font-size:16px;
+  line-height:1.9;
+}
+
+.sub{
+  margin-bottom:25px;
+  font-style:italic;
+}
+
+.card{
+  background:rgba(255,255,255,.78);
+  border:1px solid #ffffff;
+  border-radius:25px;
+  padding:30px 23px;
+  margin:22px auto;
+  width:90%;
+  max-width:540px;
+  box-shadow:0 10px 30px rgba(180,70,120,.13);
+}
+
+button{
+  border:0;
+  background:#d63384;
+  color:white;
+  padding:14px 25px;
+  border-radius:30px;
+  font-size:15px;
+  margin:18px 5px;
+  cursor:pointer;
+  box-shadow:0 5px 15px #d6338440;
+}
+
+button:active{transform:scale(.96)}
+
+.main-sticker{
+  width:190px;
+  height:200px;
+  object-fit:contain;
+  animation:float 3s ease-in-out infinite;
+}
+
+.stickers{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+  margin-top:22px;
+}
+
+.stickers img{
+  width:130px;
+  height:145px;
+  object-fit:contain;
+  animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-12px)}
+}
+
+section{padding:30px 0}
+
+#secret{
+  display:none;
+  margin-top:25px;
+  animation:fade 1s ease;
+}
+
+@keyframes fade{
+  from{opacity:0;transform:translateY(15px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+footer{
+  padding:40px 20px;
+  color:#a34d78;
+}
+
+.heart{
+  position:fixed;
+  bottom:-30px;
+  pointer-events:none;
+  animation:rise 6s linear forwards;
+  z-index:10;
+}
+
+@keyframes rise{
+  to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+.music-note{
+  font-size:13px;
+  opacity:.75;
+}
+</style>
+</head>
+
+<body>
+
+<audio id="bgMusic" loop preload="auto">
+  <source src="Tu.mp3" type="audio/mpeg">
+</audio>
+
+<!-- INTRO -->
+<div class="hero">
+
+  <h1>Hey, You. ❤️</h1>
+
+  <p class="sub">
+    There is something I genuinely want to say.
+  </p>
+
+  <div id="mainSticker">
+    <div style="font-size:90px">🥺</div>
+  </div>
+
+  <button id="musicBtn" onclick="toggleMusic()">
+    🎵 Play Our Song
+  </button>
+
+  <p class="music-note">
+    A little music, and a message from my heart.
+  </p>
+
+</div>
+
+<!-- APOLOGY -->
+<section>
+  <div class="card">
+
+    <h2>I'm Truly Sorry. ❤️</h2>
+
+    <p>
+      I know I made a mistake, and I am not going to make excuses for it.
+      <br><br>
+
+      I realise that my actions and words may have hurt you,
+      and honestly, I feel bad knowing that I became the reason
+      behind your sadness.
+      <br><br>
+
+      I should have understood things better instead of
+      letting my emotions take over.
+      <br><br>
+
+      I am genuinely sorry. You didn't deserve to be hurt
+      because of my mistake.
+    </p>
+
+    <div class="stickers" id="stickerOne"></div>
+
+  </div>
+</section>
+
+<!-- ACCEPTING THE MISTAKE -->
+<section>
+  <div class="card">
+
+    <h2>No Excuses, Just Sorry. 🥺</h2>
+
+    <p>
+      I am not saying sorry just to make everything normal again.
+      I am saying it because I understand that I was wrong.
+      <br><br>
+
+      I should have handled things more maturely.
+      I should have thought about how you might feel
+      before saying or doing certain things.
+      <br><br>
+
+      I cannot change what happened,
+      but I can learn from it and make sure
+      I don't repeat the same mistake.
+    </p>
+
+    <div class="stickers" id="stickerTwo"></div>
+
+  </div>
+</section>
+
+<!-- HER IMPORTANCE -->
+<section>
+  <div class="card">
+
+    <h2>You Matter. 💗</h2>
+
+    <p>
+      I hope you never feel that your feelings
+      don't matter to me.
+      <br><br>
+
+      I genuinely value you, your happiness,
+      your comfort and the place you hold in my life.
+      <br><br>
+
+      I don't expect you to forget everything
+      just because I said sorry.
+      I just hope that someday,
+      you can forgive me.
+    </p>
+
+  </div>
+</section>
+
+<!-- FINAL MESSAGE -->
+<section>
+  <div class="card">
+
+    <h2>One Last Thing... 💌</h2>
+
+    <p>
+      I know a simple apology cannot undo a mistake.
+      <br><br>
+
+      But if I could go back and handle things differently,
+      I honestly would.
+      <br><br>
+
+      You deserve kindness, respect and understanding.
+      And I am sorry for the moment I failed to give you that.
+      <br><br>
+
+      Take your time. I won't force you to reply.
+      I just wanted you to know that I am truly sorry.
+    </p>
+
+    <button onclick="showMessage()">
+      One More Little Message ❤️
+    </button>
+
+    <div id="secret">
+
+      <h2>From My Heart. 🫶</h2>
+
+      <p>
+        I am sorry for my mistake.
+        <br><br>
+
+        No excuses. No arguments.
+        Just a sincere apology.
+        <br><br>
+
+        I hope this brings a little smile to your face.
+        You deserve all the happiness in the world.
+        <br><br>
+
+        Take care of yourself. ❤️
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>Made with sincerity, care and a little love. ❤️</p>
+  <p style="margin-top:8px;font-size:13px">
+    A small apology, from someone who knows he was wrong.
+  </p>
+</footer>
+
+<script>
+
+const music = document.getElementById("bgMusic");
+const musicBtn = document.getElementById("musicBtn");
+
+async function toggleMusic(){
+
+  if(music.paused){
+
+    try{
+      await music.play();
+      musicBtn.innerHTML = "⏸ Pause Music";
+    }
+
+    catch(error){
+      alert("The song could not play. Please check that Tu.mp3 is uploaded beside index.html.");
+    }
+
+  }else{
+
+    music.pause();
+    musicBtn.innerHTML = "🎵 Play Our Song";
+
+  }
+
+}
+
+function showMessage(){
+
+  document.getElementById("secret").style.display = "block";
+
+}
+
+function createHeart(){
+
+  const heart = document.createElement("div");
+
+  heart.className = "heart";
+
+  heart.innerHTML = ["❤️","💕","💗","💖","🩷"][
+    Math.floor(Math.random()*5)
+  ];
+
+  heart.style.left = Math.random()*100 + "vw";
+  heart.style.fontSize = (16 + Math.random()*18) + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(()=>heart.remove(),6000);
+
+}
+
+setInterval(createHeart,700);
+
+
+// Load uploaded stickers automatically
+async function loadStickers(){
+
+  const repoURL =
+  "https://api.github.com/repos/itx-cyamx/Sorry-/contents/";
+
+  try{
+
+    const response = await fetch(repoURL);
+
+    if(!response.ok) throw new Error("Repository files unavailable");
+
+    const files = await response.json();
+
+    const images = files.filter(file =>
+      file.name.startsWith("IMG_") &&
+      /\.(jpg|jpeg|png|gif|webp)$/i.test(file.name)
+    ).sort((a,b)=>a.name.localeCompare(b.name));
+
+    const locations = [
+      "mainSticker",
+      "stickerOne",
+      "stickerTwo"
+    ];
+
+    images.slice(0,3).forEach((file,index)=>{
+
+      const img = document.createElement("img");
+
+      img.src = file.download_url;
+      img.alt = "Uploaded sticker";
+
+      if(index === 0){
+        img.className = "main-sticker";
+      }
+
+      document.getElementById(locations[index]).appendChild(img);
+
+    });
+
+  }catch(error){
+
+    console.log("Sticker loading error:",error);
+
+  }
+
+}
+
+loadStickers();
+
+</script>
+
+</body>
+</html>
