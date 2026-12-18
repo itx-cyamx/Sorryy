@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Little Apology For You ❤️</title>
+<title>A Little Apology For Ninu ❤️</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{
@@ -52,7 +52,7 @@ animation:rise 6s linear forwards;z-index:10}
 </audio>
 
 <div class="hero">
-<h1>Hey, You. ❤️</h1>
+<h1>Hey Ninu. ❤️</h1>
 <p class="sub">There is something I genuinely want to say.</p>
 <div id="mainSticker"><div style="font-size:90px">🥺</div></div>
 <button id="musicBtn" onclick="toggleMusic()">🎵 Play Our Song</button>
@@ -131,7 +131,7 @@ I just wanted you to know that I am truly sorry.
 </p>
 <button onclick="showMessage()">One More Little Message ❤️</button>
 <div id="secret">
-<h2>From My Heart. 🫶</h2>
+<h2>From My Heart, Ninu. 🫶</h2>
 <p>
 I am sorry for my mistake.
 <br><br>
@@ -141,7 +141,7 @@ Just a sincere apology.
 I hope this brings a little smile to your face.
 You deserve all the happiness in the world.
 <br><br>
-Take care of yourself. ❤️
+Take care of yourself, Ninu. ❤️
 </p>
 </div>
 </div>
@@ -150,7 +150,7 @@ Take care of yourself. ❤️
 <footer>
 <p>Made with sincerity, care and a little love. ❤️</p>
 <p style="margin-top:8px;font-size:13px">
-A small apology, from someone who knows he was wrong.
+A small apology, especially for Ninu.
 </p>
 </footer>
 
@@ -195,7 +195,7 @@ if(!response.ok)throw new Error("Repository unavailable");
 const files=await response.json();
 const images=files.filter(file=>
 file.name.startsWith("IMG_") &&
-/.(jpg|jpeg|png|gif|webp)$/i.test(file.name)
+/\. (jpg|jpeg|png|gif|webp)$/i.test(file.name)
 ).sort((a,b)=>a.name.localeCompare(b.name));
 
 const locations=["mainSticker","stickerOne","stickerTwo"];
